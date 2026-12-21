@@ -1,0 +1,175 @@
+indicator_code,indicator,country_code,country,year,sugar_availability_g_day
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),IRL,Ireland,2019,100.3
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),DEU,Germany,2019,100.6
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),AUS,Australia,2019,100.7
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MRT,Mauritania,2019,101.2
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),DOM,Dominican Republic,2019,102.5
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),HRV,Croatia,2019,102.8
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ARG,Argentina,2019,104.6
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MKD,North Macedonia,2019,106.8
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),DMA,Dominica,2019,107.0
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),LCA,Saint Lucia,2019,107.3
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BRA,Brazil,2019,107.8
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),LBN,Lebanon,2019,108.7
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BLZ,Belize,2019,110.5
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),URY,Uruguay,2019,110.7
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),HND,Honduras,2019,111.8
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),NIC,Nicaragua,2019,112.2
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SUR,Suriname,2019,112.7
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),DJI,Djibouti,2019,112.8
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SLV,El Salvador,2019,113.1
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),CHE,Switzerland,2019,113.7
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),AUT,Austria,2019,114.5
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MYS,Malaysia,2019,116.1
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),CHL,Chile,2019,117.1
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),THA,Thailand,2019,117.3
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MLT,Malta,2019,117.4
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),DNK,Denmark,2019,119.2
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),PRK,Democratic People's Republic of Korea,2019,12.16
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),NER,Niger,2019,12.9
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),POL,Poland,2019,120.2
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),GTM,Guatemala,2019,120.3
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),CRI,Costa Rica,2019,130.4
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),NZL,New Zealand,2019,131.7
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BEL,Belgium,2019,132.4
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),JAM,Jamaica,2019,134.8
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),KIR,Kiribati,2019,135.0
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),TTO,Trinidad and Tobago,2019,137.6
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),CAF,Central African Republic,2019,14.63
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),CUB,Cuba,2019,141.0
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BRB,Barbados,2019,148.2
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MWI,Malawi,2019,15.37
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BGD,Bangladesh,2019,16.93
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BFA,Burkina Faso,2019,17.01
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),LBR,Liberia,2019,17.04
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),NPL,Nepal,2019,18.49
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),CHN,China,2019,19.1
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MDG,Madagascar,2019,20.22
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SLE,Sierra Leone,2019,20.88
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),LAO,Lao People's Democratic Republic,2019,23.37
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),TCD,Chad,2019,24.33
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),LSO,Lesotho,2019,25.34
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),RWA,Rwanda,2019,25.84
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ETH,Ethiopia,2019,26.0
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),PNG,Papua New Guinea,2019,26.85
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),CMR,Cameroon,2019,26.96
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),NGA,Nigeria,2019,27.01
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MNG,Mongolia,2019,27.29
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),VNM,Viet Nam,2019,27.56
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SLB,Solomon Islands,2019,28.99
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),VUT,Vanuatu,2019,29.07
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),CIV,Cote d'Ivoire,2019,29.78
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BEN,Benin,2019,29.89
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),COM,Comoros,2019,30.3
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),LUX,Luxembourg,2019,30.41
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),GHA,Ghana,2019,30.74
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),AGO,Angola,2019,30.88
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),UGA,Uganda,2019,30.96
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),TGO,Togo,2019,31.23
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),TZA,United Republic of Tanzania,2019,32.0
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),COG,Congo,2019,32.55
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ZMB,Zambia,2019,32.49
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MLI,Mali,2019,32.71
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MOZ,Mozambique,2019,33.97
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),GIN,Guinea,2019,34.08
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),STP,Sao Tome and Principe,2019,36.88
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),KGZ,Kyrgyzstan,2019,37.48
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),JPN,Japan,2019,44.16
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SEN,Senegal,2019,44.47
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ALB,Albania,2019,45.15
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),TKM,Turkmenistan,2019,46.49
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),AFG,Afghanistan,2019,46.79
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),CPV,Cabo Verde,2019,46.99
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),GAB,Gabon,2019,46.99
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),KEN,Kenya,2019,47.34
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),IRQ,Iraq,2019,47.4
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),TJK,Tajikistan,2019,49.1
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BIH,Bosnia and Herzegovina,2019,49.84
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MDA,Republic of Moldova,2019,49.92
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),EST,Estonia,2019,51.37
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),CYP,Cyprus,2019,52.36
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ZWE,Zimbabwe,2019,53.23
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),UZB,Uzbekistan,2019,53.48
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),IND,India,2019,53.81
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),AZE,Azerbaijan,2019,54.16
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),PER,Peru,2019,54.71
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),HUN,Hungary,2019,55.1
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MNE,Montenegro,2019,55.53
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ECU,Ecuador,2019,55.7
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),OMN,Oman,2019,56.6
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SYR,Syrian Arab Republic,2019,57.29
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BOL,Bolivia (Plurinational State of),2019,57.62
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),PAK,Pakistan,2019,57.7
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),PHL,Philippines,2019,57.78
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SVK,Slovakia,2019,60.14
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),WSM,Samoa,2019,61.12
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),PRY,Paraguay,2019,61.4
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),TLS,Timor-Leste,2019,61.45
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),FJI,Fiji,2019,61.89
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ATG,Antigua and Barbuda,2019,62.25
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BWA,Botswana,2019,62.33
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),NAM,Namibia,2019,62.36
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),PRT,Portugal,2019,62.38
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MDV,Maldives,2019,62.82
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),PAN,Panama,2019,63.21
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),HTI,Haiti,2019,64.25
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),IDN,Indonesia,2019,66.11
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SWZ,Eswatini,2019,66.19
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),YEM,Yemen,2019,66.71
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SRB,Serbia,2019,67.59
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),GUY,Guyana,2019,68.96
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),KAZ,Kazakhstan,2019,69.07
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),COD,Democratic Republic of the Congo,2019,7.4
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),EGY,Egypt,2019,70.93
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BLR,Belarus,2019,71.97
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),KHM,Cambodia,2019,73.18
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),GRC,Greece,2019,74.27
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ROU,Romania,2019,74.27
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BGR,Bulgaria,2019,74.41
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),NOR,Norway,2019,74.36
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),IRN,Iran (Islamic Republic of),2019,74.58
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),DZA,Algeria,2019,75.12
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),LKA,Sri Lanka,2019,75.62
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),VEN,Venezuela (Bolivarian Republic of),2019,75.84
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),LBY,Libya,2019,77.07
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SDN,Sudan,2019,77.29
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),KOR,Republic of Korea,2019,77.37
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SVN,Slovenia,2019,77.64
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),FIN,Finland,2019,79.78
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MMR,Myanmar,2019,8.49
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ISL,Iceland,2019,80.08
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),CZE,Czechia,2019,80.82
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),GBR,United Kingdom of Great Britain and Northern Ireland,2019,81.67
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),JOR,Jordan,2019,82.03
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ZAF,South Africa,2019,82.14
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SAU,Saudi Arabia,2019,82.93
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),TUR,Türkiye,2019,83.81
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ARM,Armenia,2019,85.32
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),LVA,Latvia,2019,86.08
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ITA,Italy,2019,87.45
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),COL,Colombia,2019,88.11
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BHS,Bahamas,2019,88.41
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ESP,Spain,2019,89.42
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),BDI,Burundi,2019,9.23
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),GNB,Guinea-Bissau,2019,9.78
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),TUN,Tunisia,2019,90.58
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),USA,United States of America,2019,90.66
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SYC,Seychelles,2019,91.32
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),UKR,Ukraine,2019,91.26
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ISR,Israel,2019,91.42
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MAR,Morocco,2019,91.81
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),GRD,Grenada,2019,91.97
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),SWE,Sweden,2019,92.36
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),GMB,Gambia,2019,93.42
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),LTU,Lithuania,2019,93.92
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MEX,Mexico,2019,93.89
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),ARE,United Arab Emirates,2019,94.36
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),CAN,Canada,2019,94.52
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),KWT,Kuwait,2019,94.58
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),MUS,Mauritius,2019,95.42
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),RUS,Russian Federation,2019,96.99
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),GEO,Georgia,2019,97.42
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),VCT,Saint Vincent and the Grenadines,2019,97.4
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),FRA,France,2019,97.51
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),NLD,Netherlands (Kingdom of the),2019,98.38
+ORALHEALTH_SUGAR_AVAILABILITY,Per capita availability of refined sugar (g/day),KNA,Saint Kitts and Nevis,2019,99.45
