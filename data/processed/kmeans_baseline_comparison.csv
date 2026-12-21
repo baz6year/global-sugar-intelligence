@@ -1,0 +1,3 @@
+Method,Silhouette Score,Davies-Bouldin Index
+K-Means,0.14300309084433796,1.731686877633357
+Quantile Baseline,0.11023568953703196,1.8443039875915914

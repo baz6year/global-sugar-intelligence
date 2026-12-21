@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2
+Baseline (Median),7.1621,8.839,-0.0285
+Linear Regression,7.1233,8.8677,-0.0352
+Random Forest,7.0559,8.8603,-0.0334
